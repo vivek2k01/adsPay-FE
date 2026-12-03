@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "AdEarn",
+    "slug": "adearn-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F1B33",
+    "splash": {
+      "backgroundColor": "#0F1B33"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.adearn.app"
+    },
+    "android": {
+      "package": "com.adearn.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1B33"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
